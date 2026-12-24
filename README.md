@@ -12,10 +12,10 @@
 $ whoami
 
   Meshal Alotaibi
-  Software Engineer · Riyadh, Saudi Arabia
+  Cybersecurity Graduate
 
-  Computer science background — operating systems, data structures,
-  systems programming. Building production web applications.
+  Operating systems, data structures, systems programming.
+  Building production web applications.
 ```
 
 <div align="center">
