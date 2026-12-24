@@ -37,4 +37,4 @@ Inside an operating system: threads, scheduling, synchronisation and virtual mem
 
 <img src="./art/menu.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, C, SQL, HTML and CSS. Frameworks: React, Next.js, Node.js, Tailwind, Framer Motion. Tools: Claude Code, Supabase, PostgreSQL, Vercel, Git and Linux, Figma." />
 
-Most of my repositories are private, because they are client work and coursework. Say hi on X: [@cuurll](https://x.com/cuurll)
+Most of my repositories are private, because they are client work and coursework.
