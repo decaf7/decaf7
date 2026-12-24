@@ -8,16 +8,16 @@
 
 </div>
 
-```console
+<pre>
 $ whoami
 
   Meshal Alotaibi
   Cybersecurity Graduate
 
   Operating systems, data structures, systems programming.
-  I've built many websites, like aldeyabi.com
-  and athran.com.sa, and Orbit, my own voice assistant.
-```
+  I've built many websites, like <a href="https://aldeyabi.com">aldeyabi.com</a>
+  and <a href="https://athran.com.sa">athran.com.sa</a>, and Orbit, my own voice assistant.
+</pre>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:003B00,100:000000&height=2" width="100%" alt="" />
