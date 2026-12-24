@@ -1,83 +1,40 @@
-<div align="center">
+<img src="./art/desk.svg" width="100%" alt="Meshal. A desk in pixels: a laptop writing code and seven cups, the last one still steaming." />
 
-<img src="./glow.svg" width="100%" alt="" />
+### Hi, I'm Meshal
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2600&pause=900&color=00FF41&center=true&vCenter=true&width=760&height=60&lines=Cybersecurity+Graduate;I+build+Orbit%2C+a+voice+assistant" alt="Cybersecurity Graduate" />
+I love building things: AI agents that really do the work, websites, apps, games, and whatever I get curious about next. I studied cybersecurity, so I also like knowing how things work underneath, down to the operating system.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00FF41,100:000000&height=2" width="100%" alt="" />
+### Things I've built
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./art/agents.svg" width="100%" alt="A list of jobs that ticks itself off" />
+<br /><b>AI agents</b><br />
+Agents that take a job and do it, instead of only talking about it. One of them is a voice agent for the Mac, in English and Arabic. Python and Swift.
+</td>
+<td width="50%" valign="top">
+<a href="https://aldeyabi.com"><img src="./art/aldeyabi.svg" width="100%" alt="The same web page twice, from left to right and from right to left" /></a>
+<br /><b><a href="https://aldeyabi.com">Al-Deyabi Group</a></b><br />
+A company website in Arabic and English, with its own system for editing the content. Next.js, TypeScript and Supabase.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://athran.com.sa"><img src="./art/athran.svg" width="100%" alt="A clapperboard between two strips of film" /></a>
+<br /><b><a href="https://athran.com.sa">Athran</a></b><br />
+The website of a creative, media and technology company.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/decaf7/-Pintos-Project"><img src="./art/pintos.svg" width="100%" alt="Four threads running to one processor" /></a>
+<br /><b><a href="https://github.com/decaf7/-Pintos-Project">Pintos</a></b><br />
+Inside an operating system: threads, scheduling, synchronisation and virtual memory. C.
+</td>
+</tr>
+</table>
 
-<pre>
-$ whoami
+### What I work with
 
-  Meshal Alotaibi
-  Cybersecurity Graduate
+<img src="./art/menu.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, C, SQL, HTML and CSS. Frameworks: React, Next.js, Node.js, Tailwind, Framer Motion. Tools: Claude Code, Supabase, PostgreSQL, Vercel, Git and Linux, Figma." />
 
-  Operating systems, data structures, systems programming.
-  I've built many websites, like <a href="https://aldeyabi.com">aldeyabi.com</a>
-  and <a href="https://athran.com.sa">athran.com.sa</a>, and Orbit, my own voice assistant.
-</pre>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:003B00,100:000000&height=2" width="100%" alt="" />
-</div>
-
-## `> ls ./languages`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=for-the-badge&logo=typescript&logoColor=00FF41" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=00FF41" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=00FF41" alt="Python" />
-<img src="https://img.shields.io/badge/C-0d0d0d?style=for-the-badge&logo=c&logoColor=00FF41" alt="C" />
-<img src="https://img.shields.io/badge/SQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=00FF41" alt="SQL" />
-<img src="https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=00FF41" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css3&logoColor=00FF41" alt="CSS3" />
-
-</div>
-
-## `> ls ./frameworks`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/React-0d0d0d?style=for-the-badge&logo=react&logoColor=00FF41" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-0d0d0d?style=for-the-badge&logo=nextdotjs&logoColor=00FF41" alt="Next.js" />
-<img src="https://img.shields.io/badge/Node.js-0d0d0d?style=for-the-badge&logo=nodedotjs&logoColor=00FF41" alt="Node.js" />
-<img src="https://img.shields.io/badge/Tailwind-0d0d0d?style=for-the-badge&logo=tailwindcss&logoColor=00FF41" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Framer_Motion-0d0d0d?style=for-the-badge&logo=framer&logoColor=00FF41" alt="Framer Motion" />
-
-</div>
-
-## `> ls ./tools`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=00FF41" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Supabase-0d0d0d?style=for-the-badge&logo=supabase&logoColor=00FF41" alt="Supabase" />
-<img src="https://img.shields.io/badge/Vercel-0d0d0d?style=for-the-badge&logo=vercel&logoColor=00FF41" alt="Vercel" />
-<img src="https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=00FF41" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub" />
-<img src="https://img.shields.io/badge/Linux-0d0d0d?style=for-the-badge&logo=linux&logoColor=00FF41" alt="Linux" />
-<img src="https://img.shields.io/badge/VS_Code-0d0d0d?style=for-the-badge&logo=visualstudiocode&logoColor=00FF41" alt="VS Code" />
-<img src="https://img.shields.io/badge/Figma-0d0d0d?style=for-the-badge&logo=figma&logoColor=00FF41" alt="Figma" />
-
-</div>
-
-## `> ls ./projects`
-
-| | Project | Description | Stack |
-|---|---|---|---|
-| `01` | **[Orbit](https://github.com/decaf7/orbit)** | Voice assistant for macOS — talks in Arabic and English, sees the screen and gets things done on it. | `Python` `macOS` |
-| `02` | **[Al-Deyabi Group](https://aldeyabi.com)** | Corporate website and custom content management system — bilingual content, role-based editing, image and document handling. | `Next.js` `TypeScript` `Supabase` |
-| `03` | **[Athran](https://athran.com.sa)** | Website for a creative, media and technology company. | `Web` |
-| `04` | **Pintos** | Operating-system kernel — threads, scheduling, synchronisation, virtual memory. | `C` |
-| `05` | **ACME Hardware** | Inventory and ordering system built for a systems-analysis course. | `Web` |
-
-<sub>Most repositories are private — client work and coursework.</sub>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00FF41,100:000000&height=2" width="100%" alt="" />
-
-</div>
+Most of my repositories are private, because they are client work and coursework. Say hi on X: [@cuurll](https://x.com/cuurll)
