@@ -67,9 +67,10 @@ $ whoami
 
 | | Project | Description | Stack |
 |---|---|---|---|
-| `01` | **[Al-Deyabi Group](https://aldeyabi.com)** | Corporate website and custom content management system — bilingual content, role-based editing, image and document handling. | `Next.js` `TypeScript` `Supabase` |
-| `02` | **Pintos** | Operating-system kernel — threads, scheduling, synchronisation, virtual memory. | `C` |
-| `03` | **ACME Hardware** | Inventory and ordering system built for a systems-analysis course. | `Web` |
+| `01` | **Orbit** | Voice assistant for macOS — talks in Arabic and English, sees the screen and gets things done on it. | `Python` `macOS` |
+| `02` | **[Al-Deyabi Group](https://aldeyabi.com)** | Corporate website and custom content management system — bilingual content, role-based editing, image and document handling. | `Next.js` `TypeScript` `Supabase` |
+| `03` | **Pintos** | Operating-system kernel — threads, scheduling, synchronisation, virtual memory. | `C` |
+| `04` | **ACME Hardware** | Inventory and ordering system built for a systems-analysis course. | `Web` |
 
 <sub>Most repositories are private — client work and coursework.</sub>
 
