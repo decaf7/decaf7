@@ -9,9 +9,9 @@ I love building things: AI agents that really do the work, websites, apps, games
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./art/agents.svg" width="100%" alt="A list of jobs that ticks itself off" />
-<br /><b>AI agents: Orbit</b><br />
-Agents that take a job and do it, instead of only talking about it. Orbit is my voice agent for the Mac: you talk to her in English or Arabic, and she does the work in your apps. Python and Swift.
+<a href="https://github.com/decaf7/orbit"><img src="./art/agents.svg" width="100%" alt="A list of jobs that ticks itself off" /></a>
+<br /><a href="https://github.com/decaf7/orbit"><b>AI agents</b></a><br />
+Agents that take a job and do it, instead of only talking about it. One of them is a voice agent for the Mac: you talk to it in English or Arabic, and it does the work in your apps. Python and Swift.
 </td>
 <td width="50%" valign="top">
 <a href="https://aldeyabi.com"><img src="./art/aldeyabi.svg" width="100%" alt="The same web page twice, from left to right and from right to left" /></a>
