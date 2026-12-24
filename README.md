@@ -11,7 +11,7 @@
 <pre>
 $ whoami
 
-  Meshal Alotaibi
+  Meshal
   Cybersecurity Graduate
 
   Operating systems, data structures, systems programming.
