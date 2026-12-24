@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./matrix.svg" width="100%" alt="" />
+<img src="./rain.svg" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2600&pause=900&color=00FF41&center=true&vCenter=true&width=760&height=60&lines=Meshal+Alotaibi;Software+Engineer;Riyadh+%C2%B7+Saudi+Arabia" alt="Meshal Alotaibi — Software Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2600&pause=900&color=00FF41&center=true&vCenter=true&width=760&height=60&lines=Cybersecurity+Graduate;I+build+Orbit%2C+a+voice+assistant" alt="Cybersecurity Graduate" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00FF41,100:000000&height=2" width="100%" alt="" />
 
