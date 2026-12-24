@@ -15,7 +15,8 @@ $ whoami
   Cybersecurity Graduate
 
   Operating systems, data structures, systems programming.
-  Building production web applications.
+  I've built many websites, like aldeyabi.com,
+  and Orbit, my own voice assistant.
 ```
 
 <div align="center">
