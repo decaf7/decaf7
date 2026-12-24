@@ -15,8 +15,8 @@ $ whoami
   Cybersecurity Graduate
 
   Operating systems, data structures, systems programming.
-  I've built many websites, like aldeyabi.com,
-  and Orbit, my own voice assistant.
+  I've built many websites, like aldeyabi.com
+  and athran.com.sa, and Orbit, my own voice assistant.
 ```
 
 <div align="center">
@@ -70,8 +70,9 @@ $ whoami
 |---|---|---|---|
 | `01` | **Orbit** | Voice assistant for macOS — talks in Arabic and English, sees the screen and gets things done on it. | `Python` `macOS` |
 | `02` | **[Al-Deyabi Group](https://aldeyabi.com)** | Corporate website and custom content management system — bilingual content, role-based editing, image and document handling. | `Next.js` `TypeScript` `Supabase` |
-| `03` | **Pintos** | Operating-system kernel — threads, scheduling, synchronisation, virtual memory. | `C` |
-| `04` | **ACME Hardware** | Inventory and ordering system built for a systems-analysis course. | `Web` |
+| `03` | **[Athran](https://athran.com.sa)** | Website for a creative, media and technology company. | `Web` |
+| `04` | **Pintos** | Operating-system kernel — threads, scheduling, synchronisation, virtual memory. | `C` |
+| `05` | **ACME Hardware** | Inventory and ordering system built for a systems-analysis course. | `Web` |
 
 <sub>Most repositories are private — client work and coursework.</sub>
 
