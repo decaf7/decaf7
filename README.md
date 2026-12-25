@@ -28,7 +28,7 @@ The website of a creative, media and technology company.
 <td width="50%" valign="top">
 <a href="https://github.com/decaf7/-Pintos-Project"><img src="./art/pintos.svg" width="100%" alt="Four threads running to one processor" /></a>
 <br /><b><a href="https://github.com/decaf7/-Pintos-Project">Pintos</a></b><br />
-Inside an operating system: threads, scheduling, synchronisation and virtual memory. C.
+Inside an operating system: threads, scheduling, synchronisation and virtual memory. C. And <a href="https://github.com/decaf7/wish-shell"><b>Wish</b></a>, a small Unix shell I wrote in C.
 </td>
 </tr>
 </table>
